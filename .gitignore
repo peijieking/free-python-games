@@ -16,3 +16,7 @@
 *.egg-info/
 
 .DS_Store
+
+model_log.md
+
+node_modules
